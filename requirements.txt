@@ -1,0 +1,8 @@
+numpy==1.23.5
+opencv-python==4.8.0.76
+tensorflow==2.10.0
+keras==2.10.0
+mediapipe==0.10.9
+protobuf==3.19.6
+scikit-learn
+deepface==0.0.75
